@@ -32,16 +32,37 @@ void count_bits() {
     (void)bits;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
 extern "C" int clever_fjord();
-extern "C" void radiant_meadow();
-extern "C" void radiant_willow();
+extern "C" void swift_thorn();
+extern "C" void frost_haven();
+extern "C" void clever_willow();
+extern "C" void cobalt_orbit();
 
 int main() {
     integer_power();
     shift_left();
     collect_triples();
     count_bits();
-    radiant_meadow();
-    radiant_willow();
+    alternate_sum();
+    count_zeros();
+    swift_thorn();
+    frost_haven();
+    clever_willow();
+    cobalt_orbit();
     return clever_fjord();
 }
